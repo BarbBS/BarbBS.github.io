@@ -4,7 +4,7 @@ conference: EcoMod 2026 – International Conference on Economic Modeling and Da
 location: Luxembourg
 date: 2026-07-08
 url: https://ecomod.net/conferences/ecomod2026-international-conference-on-economic-modeling-and-data-science
-slides: 
+slides: talk-2026-07-ecomod.pdf
 publication: 
 coauthors: Michał Kasperek
 ---
