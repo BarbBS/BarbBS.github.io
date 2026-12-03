@@ -4,7 +4,7 @@ conference: 34th Annual Conference of the Southern Africa Finance Association (S
 location: Cape Town, South Africa
 date: 2026-01-13
 url: 
-slides: 
+slides: talk-2026-01-safa.pdf
 publication: iaj2026-financialisation
 coauthors: Michał Kasperek
 ---
