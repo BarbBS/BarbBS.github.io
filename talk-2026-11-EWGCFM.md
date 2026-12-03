@@ -5,7 +5,7 @@ location: La Romana, Dominican Republic
 date: 2026-11-24
 url: https://hostingminds.org/
 slides: talk-2026-11-EWGCFM.pdf
-publication: najef2025-zombies
+publication: 
 coauthors: Michał Kasperek
 ---
 
